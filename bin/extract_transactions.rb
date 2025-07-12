@@ -34,7 +34,7 @@ end
 
 def write_csv(rows, output_path = 'output.csv')
   CSV.open(output_path, 'w') do |csv|
-    csv << ['Memo', 'Date', 'Amount']
+    csv << ['Memo', 'Date', 'Outflow']
     rows.each { |row| csv << row }
   end
 end
